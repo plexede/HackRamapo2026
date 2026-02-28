@@ -1,0 +1,1 @@
+nix-shell -p nodejs_24 python313Packages.fastapi python313Packages.uvicorn
